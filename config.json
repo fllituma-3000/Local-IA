@@ -1,0 +1,59 @@
+{
+  "assistant": {
+    "name": "LEO",
+    "tone": "formal_friendly",
+    "language": "es"
+  },
+  "hotkey": {
+    "toggle_listen": "ctrl+shift+space"
+  },
+  "audio": {
+    "input_device": null,
+    "sample_rate": 16000
+  },
+  "stt": {
+    "engine": "faster-whisper",
+    "model": "small",
+    "device": "cpu",
+    "compute_type": "int8",
+    "language": "es"
+  },
+  "tts": {
+    "engine": "edge-tts",
+    "voice": "es-MX-JorgeNeural",
+    "voice_gender": "male",
+    "rate": 175
+  },
+  "ollama": {
+    "base_url": "http://localhost:11434",
+    "model": "llama3.1:8b",
+    "keep_alive": "3m",
+    "timeout_seconds": 180
+  },
+  "history": {
+    "max_days": 7,
+    "ask_before_delete": true,
+    "directory": "data/history"
+  },
+  "safety": {
+    "confirm_actions": [
+      "shutdown",
+      "restart",
+      "sleep",
+      "lock",
+      "close_app",
+      "empty_recycle_bin",
+      "clean_temp"
+    ]
+  },
+  "apps": {
+    "code": "code",
+    "terminal": "wt",
+    "browser": "msedge"
+  },
+  "ui": {
+    "theme": "dark",
+    "use_emojis": false,
+    "start_minimized": true
+  }
+}
